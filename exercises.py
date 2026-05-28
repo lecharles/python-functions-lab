@@ -80,3 +80,24 @@ print('Exercise 4: Convert 0°C to Fahrenheit:', convert_temperature(0, 'C'))
 print('Exercise 4: Convert 32°F to Celsius:', convert_temperature(32, 'F'))
 print('Exercise 4: Convert 100°C to Fahrenheit:', convert_temperature(100, 'C'))
 print('Exercise 4: Convert 212°F to Celsius:', convert_temperature(212, 'F'))
+
+# Exercise 5: Sum to N
+#
+# Write a function named `sum_to` that takes a single integer n and returns the sum of all integers from 1 to n.
+#
+# Examples:
+# sum_to(6) should return 21.
+# sum_to(10) should return 55.
+#
+# Define the function and then call it below.
+
+
+
+def sum_to(n):
+    if n <= 1:
+        return n
+    return n + sum_to(n - 1)
+
+print('Exercise 5:', sum_to(6))
+print('Exercise 5.2:', sum_to(10))
+print('Exercise 5.3:', sum_to(100))
