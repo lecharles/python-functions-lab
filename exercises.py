@@ -10,6 +10,9 @@
 # Define your function and call it below.
 
 
+from itertools import product
+
+
 def calculate_area_triangle(base, height):
     return (base * height) / 2
 
@@ -136,3 +139,25 @@ def calculate_tip(bill_amount, tip_percentage):
 print('Exercise 7:', calculate_tip(50, 20))
 print('Exercise 7.2:', calculate_tip(100, 15))
 print('Exercise 7.3:', calculate_tip(75, 18))
+
+# Exercise 8: Calculate Product of Numbers
+#
+# Write a function named `product` that takes an arbitrary number of numbers, multiplies them, and returns the product.
+# Review your notes on *args for handling an arbitrary number of arguments.
+#
+# Examples:
+# product(-1, 4) should return -4.
+# product(2, 5, 5) should return 50.
+#
+# Define the function and call it with different sets of numbers to test.
+
+# args creates a tuple. arguments passed must be numbers separated by commas.
+def product(*args): 
+    result = 1
+    for num in args:
+        result *= num
+    return result
+
+print('Exercise 8:', product(2, 5, 5))
+print('Exercise 8.2:', product(-1, 4))
+print('Exercise 8.3:', product(3, 4, 2, 1))
